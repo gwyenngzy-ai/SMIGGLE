@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>TwistTock Timer Box | Play. Lock. Unlock.</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="bar">Free delivery on orders over $50 &middot; 30-day returns</div>
+<header>
+  <a class="logo" href="#" style="text-decoration:none">Smiggle</a>
+  <nav><a href="#">New in</a><a href="#">Timers</a><a href="#">Back to school</a><a href="#">Gifts</a><a class="sale" href="#">Sale</a></nav>
+  <button class="bag" aria-label="Shopping bag">Bag<b id="count">0</b></button>
+</header>
+
+<div class="crumbs"><a href="#">Home</a><span>/</span><a href="#">Timers</a><span>/</span>TwistTock</div>
+
+<main class="product">
+  <div class="stage">
+    <span class="sticker s1">New</span>
+    <span class="sticker s2">Drag to rotate &middot; Scroll to zoom</span>
+    <model-viewer id="gear" class="no-hotspots" src="animation.glb" ar ar-modes="webxr scene-viewer quick-look" camera-controls tone-mapping="neutral" poster="poster.png" shadow-intensity="1" camera-orbit="-88.57deg 86.98deg 0.45m" camera-target="0m 0.0976m 0m" field-of-view="30deg" min-camera-orbit="auto auto 0.1m" max-camera-orbit="auto auto 3m" interaction-prompt="none" alt="TwistTock timer box">
+      <button class="Hotspot" slot="hotspot-1" data-position="-0.0179m 0.1107m 0.0165m" data-normal="-1m 0m 0m" data-visibility-attribute="visible"><div class="HotspotAnnotation">UI screen</div></button>
+      <button class="Hotspot" slot="hotspot-2" data-position="-0.0153m 0.0602m -0.0418m" data-normal="-0.81m -0.45m -0.38m" data-visibility-attribute="visible"><div class="HotspotAnnotation">Manual timer</div></button>
+      <button class="Hotspot" slot="hotspot-3" data-position="-0.0046m 0.1628m -0.0436m" data-normal="-0.84m -0.48m 0.27m" data-visibility-attribute="visible"><div class="HotspotAnnotation">Locking mechanism</div></button>
+      <div class="progress-bar hide" slot="progress-bar"><div class="update-bar"></div></div>
+      <button slot="ar-button" id="ar-button">View in your space</button>
+      <div id="ar-prompt"><img src="ar_hand_prompt.png" alt=""></div>
+    </model-viewer>
+  </div>
+
+  <div class="info">
+    <p class="eyebrow">Smiggle Timers</p>
+    <h1>TwistTock</h1>
+    <p class="tag">The timer box that locks up your fun, then lets it out again.</p>
+    <div class="price-row">
+      <div class="price">$129</div>
+      <span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733; <small>4.9 rating</small></span>
+    </div>
+
+    <h3>Colour</h3>
+    <div class="row" id="colours">
+      <button class="chip sw" data-v="v1"><i class="dot" style="background:#3b6fe0"></i>Blue</button>
+      <button class="chip sw" data-v="v2"><i class="dot" style="background:#c3c8d2"></i>Textured</button>
+      <button class="chip sw on" data-v="v3"><i class="dot" style="background:linear-gradient(90deg,#c79432 50%,#9d1e1f 50%)"></i>Gold &amp; Red</button>
+    </div>
+
+    <h3>Animation</h3>
+    <div class="row">
+      <button class="play" id="a1"><svg viewBox="0 0 16 16"><path d="M3 1l12 7-12 7z"/></svg><span>Unlock</span></button>
+      <button class="play" id="a2"><svg viewBox="0 0 16 16"><path d="M3 1l12 7-12 7z"/></svg><span>Exploded view</span></button>
+    </div>
+
+    <h3>View</h3>
+    <div class="row" id="views">
+      <button class="chip" data-o="-34.9 68.85">Perspective</button>
+      <button class="chip" data-o="-88.57 86.98">Front</button>
+      <button class="chip" data-o="-89.08 0.01">Top</button>
+      <button class="chip" data-o="2.268 90.32">Side</button>
+    </div>
+
+    <h3>Hotspots</h3>
+    <div class="row">
+      <button class="chip" id="hs-toggle" aria-pressed="false">Show hotspot</button>
+    </div>
+
+    <button class="add" id="add">Add to bag</button>
+
+    <div class="perks">
+      <span><i>&#128666;</i>Free delivery $50+</span>
+      <span><i>&#128260;</i>30-day returns</span>
+      <span><i>&#127873;</i>Gift wrap</span>
+    </div>
+
+    <div class="acc">
+      <details open><summary>About this product</summary><p>TwistTock is a timer box with layers that slide apart and click back together. Set the countdown by hand, watch it on the screen, and keep everything locked away until time is up.</p></details>
+      <details><summary>Delivery &amp; returns</summary><p>Free delivery on orders over $50. Not right? Return it within 30 days.</p></details>
+    </div>
+  </div>
+</main>
+
+<section class="love">
+  <div class="head">
+    <p>Features</p>
+    <h2>Three bits of brilliant</h2>
+    <span>Everything you need to play, lock and unlock.</span>
+  </div>
+  <div class="cards">
+    <div class="card"><div class="em">&#128274;</div><h3>Locking mechanism</h3><p>Layers slide apart and click back together, so everything stays safely tucked away.</p></div>
+    <div class="card"><div class="em">&#9200;</div><h3>Manual timer</h3><p>Twist the dial to set your own countdown. No batteries, no fuss.</p></div>
+    <div class="card"><div class="em">&#128250;</div><h3>Bright UI screen</h3><p>A clear little screen shows you exactly how much time is left.</p></div>
+  </div>
+</section>
+
+<footer>
+  <div class="fgrid">
+    <div><div class="logo">Smiggle</div><p>Made for curious minds. Play, lock and unlock.</p></div>
+    <div><h4>Shop</h4><a href="#">New in</a><a href="#">Timers</a><a href="#">Gifts</a><a href="#">Sale</a></div>
+    <div><h4>Help</h4><a href="#">Delivery</a><a href="#">Returns</a><a href="#">Contact us</a></div>
+    <div><h4>Company</h4><a href="#">About</a><a href="#">Stores</a><a href="#">Careers</a></div>
+  </div>
+  <div class="copy">&copy; 2026 TwistTock. All rights reserved.</div>
+</footer>
+<div id="toast" role="status">Added to your bag!</div>
+
+<script src="script.js"></script>
+<script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.4.0/model-viewer.min.js"></script>
+</body>
+</html>
